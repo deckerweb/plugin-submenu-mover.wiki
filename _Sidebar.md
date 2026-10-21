@@ -1,14 +1,15 @@
-## Plugin Submenu Mover
-[Home](Home) · [Startseite](Startseite)
+## English
 
-### English
-- [Documentation](English)
+- [Home](Home)
+- [Getting started and user guide](English)
 - [FAQ by topic](FAQ-by-topic)
-- [Complete changelog](Changelog-EN)
+- [Changelog](Changelog-EN)
+- [Help and security](English#support)
 
-### Deutsch
-- [Dokumentation](Deutsch)
+## Deutsch
+
+- [Startseite](Startseite)
+- [Erste Schritte und Anleitung](Deutsch)
 - [Fragen nach Themen](Fragen-nach-Themen)
-- [Vollständiger Verlauf](Changelog-DE)
-
-[Download](https://github.com/deckerweb/plugin-submenu-mover/releases/latest)
+- [Changelog](Changelog-DE)
+- [Hilfe und Sicherheit](Deutsch#support)

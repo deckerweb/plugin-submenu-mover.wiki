@@ -14,7 +14,7 @@ Persönliche Favoriten, kurze Bezeichnungen und dauerhaft eingehängte Plugin-Gr
 
 Das Ziel ist seit 2022 dasselbe: weniger Zeit mit Suchen verbringen und leichter mit WordPress arbeiten.
 
-**2.0.0** · WordPress **6.7+** · PHP **8.3+**
+**2.0.1** · WordPress **6.7+** · PHP **8.3+**
 
 [FAQ](#faq) · [Änderungsverlauf](#changelog) · [GitHub](https://github.com/deckerweb/plugin-submenu-mover)
 
@@ -86,7 +86,7 @@ Originalmenü für eine Stunde anzeigen stellt die ursprüngliche Navigation vor
 
 ### Voraussetzungen und gemeinsame Komponenten
 
-WordPress 6.7+ und PHP 8.3+ bleiben die Mindestanforderungen. Enthalten sind deckerweb Library 1.0.0 und Updater 2.1.0; ein zusätzliches Komponenten-Plugin ist nicht erforderlich. Der optionale Onlinekatalog der Library ist zunächst ausgeschaltet. Der Updater ruft stabile Release-Metadaten und gewählte Updatepakete von GitHub ab. Keine Telemetrie. Die Auslieferung erfolgt ausschließlich als installierbares Plugin-ZIP.
+WordPress 6.7+ und PHP 8.3+ bleiben die Mindestanforderungen. Enthalten sind deckerweb Library 1.1.0 und Updater 2.2.1; ein zusätzliches Komponenten-Plugin ist nicht erforderlich. Der optionale Onlinekatalog der Library ist zunächst ausgeschaltet. Der Updater ruft stabile Release-Metadaten und gewählte Updatepakete von GitHub ab. Keine Telemetrie. Die Auslieferung erfolgt ausschließlich als installierbares Plugin-ZIP.
 
 ### Gruppenleiste und Kurzbezeichnungen
 
@@ -132,30 +132,7 @@ Deaktivierung erhält die Konfiguration. Deinstallation entfernt temporäre Vors
 <a id="changelog"></a>
 ## Änderungsverlauf
 
-### 2.0.0 · 2026-10-19
-- Neu: Optionaler Plugin-Hub mit Karten, Suche und dauerhaft eingehängter Plugin-Gruppe.
-- Neu: Persönliche Favoriten und Kurzbezeichnungen, Befehlspalette und Site Health.
-- Neu: Positionswahl, Auswahlvorlagen und durchsuchbare Benutzer-Ausnahmen.
-- Verbessert: Navigation, Einstellungen und Vektorgrafiken.
-- Behoben: Erkennung von ACF und JetFormBuilder.
-- Sonstiges: Erfordert PHP 8.3 oder neuer; WordPress weiterhin 6.7 oder neuer.
-
-
-
-
-
-
-
-
-
-
-
-### 1.4.0 · 2025-03-28
-- Neu: Erste öffentliche Version mit klassenbasierter Architektur.
-- Sonstiges: Grundlage ist die seit 2022 privat verwendete Version.
-
-### 1.0.0 · 2022-07
-- Neu: Erste private Version.
+[Vollständiger Verlauf](Changelog-DE)
 
 
 ## Autor und Zweck

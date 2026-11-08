@@ -14,7 +14,7 @@ Persönliche Favoriten, kurze Bezeichnungen und dauerhaft eingehängte Plugin-Gr
 
 Das Ziel ist seit 2022 dasselbe: weniger Zeit mit Suchen verbringen und leichter mit WordPress arbeiten.
 
-**2.0.1** · WordPress **6.7+** · PHP **8.3+**
+**2.0.2** · WordPress **6.7+** · PHP **8.3+**
 
 [FAQ](#faq) · [Änderungsverlauf](#changelog) · [GitHub](https://github.com/deckerweb/plugin-submenu-mover)
 

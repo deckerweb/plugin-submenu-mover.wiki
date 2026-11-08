@@ -14,7 +14,7 @@ Personal favorites, short labels and persistent plugin groups make recurring tas
 
 The goal has stayed the same since 2022: spend less time looking for things and make working with WordPress easier.
 
-**2.0.1** · WordPress **6.7+** · PHP **8.3+**
+**2.0.2** · WordPress **6.7+** · PHP **8.3+**
 
 [FAQ](#faq) · [Changelog](#changelog) · [GitHub](https://github.com/deckerweb/plugin-submenu-mover)
 
